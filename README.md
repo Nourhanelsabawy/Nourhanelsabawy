@@ -1,71 +1,156 @@
-<h1 align="center">Hi 👋, I'm Nourhan M. Elsabawy</h1>
-<h3 align="center"> Data Analytics Engineer @4Sale | Certified PL300 , DP600 & DP900 </h3>
-<br>
-<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=Nourhanelsabawy&label=Profile%20views&color=0e75b6&style=flat"
-    alt="nourhan" /> 
-  </p>
-<br>
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+<div align="center">
 
-💡 A data enthusiast with a Bachelor's degree in Artificial Intelligence (GPA: 3.85/4)
+```
+✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ✦
+```
 
-🎓 Woman TechMaker Ambassador 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=🌙%20Nourhan%20M.%20Elsabawy&fontColor=c4b5f0&fontSize=40&fontAlignY=60&desc=✦%20Data%20Analytics%20Engineer%20%&descAlignY=85&descSize=16&descColor=9b8ec4" />
 
-🎓 Microsoft Beta Student Ambassador 
+```
+· ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦
+```
 
-📫 Contact me at: nourhanelsabawy@gmail.com
- 
-📄 Take a look at my <a href="https://drive.google.com/file/d/1nsQRWZuWSdwiiaKqHlVn20MvWirZA_F8/view?usp=sharing" target="_blank">CV</a>
+[![Profile Views](https://komarev.com/ghpvc/?username=Nourhanelsabawy&label=✦%20visitors&color=7F77DD&style=flat)](https://github.com/Nourhanelsabawy)
 
-⚡ Fun fact: Food 🍲 and music 🎶 keep me energized and inspired.
-<br>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/nourhan-mohamed-elsabawy/" target="_blank"> 
-  <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/0/01/LinkedIn_Logo.svg" height="30" width="90" /></a>
- <a href="https://www.facebook.com/nourhan.elsabawy" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
-      alt="nourhan.elsabawya" height="30" width="40" /></a>
- <a href="https://www.hackerrank.com/profile/nourhanelsabawy" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-      alt="nourhanelsabawy" height="30" width="40" /></a>
- <a href="https://www.kaggle.com/nourhanelsabawy" target="_blank">
-  <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaggle_logo.png" height="30" width="90" /></a>
- <a href="https://codeforces.com/profile/Noury." target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="30" width="40" /></a> <a href="https://codeforces.com/profile/Noury." target="_blank">
-  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" width="40" height="40"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
-</p>
+</div>
 
 <br>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" />
-  </a>
-  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="tableau" width="40" height="40" />
-  </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="power bi" width="40" height="40" />
-  </a>
-</p>
+<div align="center">
 
+![](https://img.shields.io/badge/🏢_@-4Sale_International-2a1f4a?style=for-the-badge&labelColor=2a1f4a&color=c4b5f0)
+&nbsp;
+![](https://img.shields.io/badge/📜-PL--300_·_DP--600_·_DP--900-0f1f3d?style=for-the-badge&color=90bff5)
+&nbsp;
+![](https://img.shields.io/badge/📰-Springer_·_IEEE_·_Nature-0a2a22?style=for-the-badge&color=7dd8b8)
 
+![](https://img.shields.io/badge/🌍_Google-WTM_Ambassador-2a1a00?style=for-the-badge&color=f0c070)
+&nbsp;
+![](https://img.shields.io/badge/⚡_Microsoft-Beta_Ambassador-1a1040?style=for-the-badge&color=c4b5f0)
+
+</div>
 
 <br>
 
+---
+
+## 🌙 &nbsp; hey, it's me!
+
+> *"somewhere between a snowflake queries and a tableau dashboards,*
+> *I found my kind of magic."*
+
+I'm **Nourhan** — a Data Analytics Engineer who turns raw, messy data into stories that actually mean something. By day I'm building end-to-end analytics at **4Sale**, Kuwait's biggest classifieds platform — dbt models, Snowflake queries , Tableau dashboards that millions of user journeys flow through. ✨
+
+
+```
+Analytics Engineer @ 4Sale International  
+B.Sc. Artificial Intelligence — Kafrelshikh University (GPA: 3.9/4.0, Excellent with Honors)  
+Publications: Springer LNNS · IEEE Xplore · Scientific Reports (Nature)  
+Contact: nourhanelsabawy@gmail.com
+```
+
+> ⚡ *fun fact — food 🍲 and music 🎶 are my fuel. great data helps too.*
+
+<br>
+
+---
+
+## 🛠️ &nbsp; my little corner of the tech universe
+
+<div align="center">
+
+| ✨ | Specialty | Stack |
+|:---:|:---|:---|
+| 🌀 | **Analytics Engineering** | `dbt` `Snowflake` `Airflow` `SSIS` `Fabric` `Docker` |
+| 📊 | **BI & Visualization** | `Tableau` `Looker` `Power BI` `Grafana` `Superset` |
+| ☁️ | **Databases & Cloud** | `Snowflake` `MySQL` `PostgreSQL` `Azure Synapse` `ADF` |
+| 🐍 | **Programming & ML** | `Python` `SQL` `DAX` `PySpark` `TensorFlow` `Sklearn` |
+| 🐘 | **Big Data** | `Hadoop` `Spark` `Hive` |
+| ⚡ | **Power Platform** | `Power Apps` `Power Automate` `SSAS` `SSRS` |
+
+</div>
+
+<br>
+
+---
+
+## 🏅 &nbsp; certifications & badges of honour
+
+<div align="center">
+
+![PL-300](https://img.shields.io/badge/✦_PL--300-Power_BI-0078D4?style=flat-square&logo=powerbi&logoColor=white)
+![DP-600](https://img.shields.io/badge/✦_DP--600-Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![DP-900](https://img.shields.io/badge/✦_DP--900-Azure_Data_Fundamentals-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![HCIA](https://img.shields.io/badge/✦_HCIA--AI-Huawei-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
+![HCIP](https://img.shields.io/badge/✦_HCIP--AI-Huawei-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
+![HackerRank](https://img.shields.io/badge/✦_SQL-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)
+![Airflow](https://img.shields.io/badge/✦_Airflow_3-Fundamentals-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+
+</div>
+
+<br>
+
+---
+
+## 📰 &nbsp; things i wrote & got published (wild, right?)
+
+<br>
+
+```
+✦  Leverage DINOv2 on Parasitic Egg Detection
+   └─ Springer LNNS · ISBCom 2025 (Vol. 1)
+   └─ 🔗 link.springer.com/book/9789819654727
+```
+
+```
+✦  Explainable Self-Supervised Learning for Medical Image Diagnosis
+   └─ Scientific Reports (Nature) · 2025
+```
+
+```
+✦  Ensemble Machine Learning for Breast Cancer Detection
+   └─ IEEE Xplore · 2024
+```
+
+```
+✦  Optimizing Medical Image Classification Using Advanced Segmentation Models
+   └─ IEEE Xplore · 2024
+```
+
+<br>
+
+---
+
+## 🌍 &nbsp; community & giving back
+
+| | |
+|:---:|:---|
+| ⚡ | **Microsoft Beta Ambassador** — Led data analysis team, organized workshops & spoke at Global Fabric Day at the Microsoft Egypt Office |
+| 🟢 | **Google Women Techmakers Ambassador** — Championing diversity through mentorship, events & community workshops |
+
+<br>
+
+---
+
+## 🌙 &nbsp; find me across :
+
+<div align="center">
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect!-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nourhan-mohamed-elsabawy)
+[![Medium](https://img.shields.io/badge/Medium-I_write_things-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@nourhanelsabawy)
+[![Kaggle](https://img.shields.io/badge/Kaggle-I_compete-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/nourhanelsabawy)
+[![GitHub](https://img.shields.io/badge/GitHub-I_build-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nourhanelsabawy)
+[![HackerRank](https://img.shields.io/badge/HackerRank-I_solve-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/profile/nourhanelsabawy)
+[![Codeforces](https://img.shields.io/badge/Codeforces-I_grind-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Noury.)
+
+<br>
+
+```
+✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ✦
+          the moon is always there — so am i 🌙
+✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦
+```
+
+</div>
