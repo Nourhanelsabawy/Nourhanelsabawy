@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46" role="img" aria-label="Email">
+<defs><clipPath id="c"><rect width="150" height="46" rx="23"/></clipPath><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="150" height="46" fill="#0f162e"/><rect x="-80" width="60" height="46" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-80;210" dur="3.6s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="148" height="44" rx="22" fill="none" stroke="#f87171" stroke-width="1.6"/>
+<circle cx="24" cy="23" r="5" fill="#f87171"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="40" y="28.5" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#f1f5f9">Email</text></svg>

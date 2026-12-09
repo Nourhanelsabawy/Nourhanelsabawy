@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Medallion architecture: raw, bronze, silver, gold, dashboards">
+<defs><clipPath id="c"><rect width="1000" height="230" rx="16"/></clipPath><filter id="bl"><feGaussianBlur stdDeviation="4"/></filter><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6d7bd9" stroke-opacity=".07"/></pattern></defs>
+<style>.f{animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-20}}.pu{animation:pu 3.6s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.5}50%{opacity:1}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="230" fill="#0b1020"/><rect width="1000" height="230" fill="url(#grid)"/>
+<text x="500" y="34" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="4" fill="#7c8aa5">THE MEDALLION PIPELINE</text>
+<path id="p0" d="M166.0 120 L223.5 120" stroke="#cd7f32" stroke-width="2" stroke-dasharray="6 4" fill="none" class="f" opacity=".8"/>
+<path d="M215.5 115 L223.5 120 L215.5 125" stroke="#cd7f32" stroke-width="2" fill="none"/>
+<circle r="4" fill="#cd7f32"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M166.0 120 L223.5 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#cd7f32"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M166.0 120 L223.5 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<path id="p1" d="M369.5 120 L427.0 120" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4" fill="none" class="f" opacity=".8"/>
+<path d="M419.0 115 L427.0 120 L419.0 125" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+<circle r="4" fill="#cbd5e1"><animateMotion dur="2.4s" begin="0.3s" repeatCount="indefinite" path="M369.5 120 L427.0 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#cbd5e1"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite" path="M369.5 120 L427.0 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+<path id="p2" d="M573.0 120 L630.5 120" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 4" fill="none" class="f" opacity=".8"/>
+<path d="M622.5 115 L630.5 120 L622.5 125" stroke="#fbbf24" stroke-width="2" fill="none"/>
+<circle r="4" fill="#fbbf24"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M573.0 120 L630.5 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#fbbf24"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M573.0 120 L630.5 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+<path id="p3" d="M776.5 120 L834.0 120" stroke="#34d399" stroke-width="2" stroke-dasharray="6 4" fill="none" class="f" opacity=".8"/>
+<path d="M826.0 115 L834.0 120 L826.0 125" stroke="#34d399" stroke-width="2" fill="none"/>
+<circle r="4" fill="#34d399"><animateMotion dur="2.4s" begin="0.9s" repeatCount="indefinite" path="M776.5 120 L834.0 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#34d399"><animateMotion dur="2.4s" begin="2.1s" repeatCount="indefinite" path="M776.5 120 L834.0 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+<rect x="20.0" y="76" width="146" height="88" rx="14" fill="#38bdf8" opacity=".12" filter="url(#bl)" class="pu" style="animation-delay:-0.0s"/>
+<rect x="20.0" y="76" width="146" height="88" rx="14" fill="#101831" stroke="#38bdf8" stroke-width="1.6"/>
+<circle cx="42.0" cy="100" r="7" fill="#38bdf8"/>
+<text x="58.0" y="105" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Raw data</text>
+<text x="93.0" y="140" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">events · transactions</text>
+<rect x="223.5" y="76" width="146" height="88" rx="14" fill="#cd7f32" opacity=".12" filter="url(#bl)" class="pu" style="animation-delay:-0.7s"/>
+<rect x="223.5" y="76" width="146" height="88" rx="14" fill="#101831" stroke="#cd7f32" stroke-width="1.6"/>
+<circle cx="245.5" cy="100" r="7" fill="#cd7f32"/>
+<text x="261.5" y="105" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Bronze</text>
+<text x="296.5" y="140" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">ingested as-is</text>
+<rect x="427.0" y="76" width="146" height="88" rx="14" fill="#cbd5e1" opacity=".12" filter="url(#bl)" class="pu" style="animation-delay:-1.4s"/>
+<rect x="427.0" y="76" width="146" height="88" rx="14" fill="#101831" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="449.0" cy="100" r="7" fill="#cbd5e1"/>
+<text x="465.0" y="105" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Silver</text>
+<text x="500.0" y="140" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">cleaned · modeled</text>
+<rect x="630.5" y="76" width="146" height="88" rx="14" fill="#fbbf24" opacity=".12" filter="url(#bl)" class="pu" style="animation-delay:-2.1s"/>
+<rect x="630.5" y="76" width="146" height="88" rx="14" fill="#101831" stroke="#fbbf24" stroke-width="1.6"/>
+<circle cx="652.5" cy="100" r="7" fill="#fbbf24"/>
+<text x="668.5" y="105" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Gold</text>
+<text x="703.5" y="140" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">business-ready marts</text>
+<rect x="834.0" y="76" width="146" height="88" rx="14" fill="#34d399" opacity=".12" filter="url(#bl)" class="pu" style="animation-delay:-2.8s"/>
+<rect x="834.0" y="76" width="146" height="88" rx="14" fill="#101831" stroke="#34d399" stroke-width="1.6"/>
+<circle cx="856.0" cy="100" r="7" fill="#34d399"/>
+<text x="872.0" y="105" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Dashboards</text>
+<text x="907.0" y="140" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#94a3b8">Tableau · Power BI</text>
+<text x="500" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="13" fill="#6b7aa8">snowflake  ·  dbt  ·  airflow  ·  one source of truth</text></g>
+<rect x=".5" y=".5" width="999" height="229" rx="16" fill="none" stroke="#252b52"/></svg>
