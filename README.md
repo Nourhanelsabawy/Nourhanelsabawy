@@ -1,156 +1,121 @@
 <div align="center">
 
-```
-✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ✦
-```
+<img src="assets/header.svg" alt="Nourhan Elsabawy, Data Analytics Engineer" width="100%">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=🌙%20Nourhan%20M.%20Elsabawy&fontColor=c4b5f0&fontSize=40&fontAlignY=60&desc=✦%20Data%20Analytics%20Engineer%20%&descAlignY=85&descSize=16&descColor=9b8ec4" />
+<br>
 
-```
-· ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦
-```
+**Data Analytics Engineer** at Nile Projects & Trading &nbsp;·&nbsp; formerly **4Sale International** &nbsp;·&nbsp; Co-author in **Nature Scientific Reports**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Nourhanelsabawy&label=✦%20visitors&color=7F77DD&style=flat)](https://github.com/Nourhanelsabawy)
+<img src="assets/divider.svg" alt="" width="100%">
 
 </div>
 
+## 🌙 hey, it's me
+
+I'm **Nourhan**. I build the layer between raw source systems and the people who make decisions: **warehouse models, pipelines and dashboards** that stay clear and reliable at scale. I also co-author machine learning research on explainable AI and medical imaging.
+
+```python
+class Nourhan:
+    role       = "Data Analytics Engineer"
+    based_in   = "Cairo, Egypt 🇪🇬"
+    education  = "B.Sc. Artificial Intelligence (Bio-AI), GPA 3.82/4.0, Excellent"
+    works_with = ["Snowflake", "dbt", "Tableau", "Power BI", "Python", "SQL"]
+    published  = ["Nature Scientific Reports", "Springer", "IEEE"]
+    fuel       = ["coffee ☕", "music 🎶", "good food 🍲", "clean data ✨"]
+
+    def morning(self):
+        self.pour_coffee()
+        self.put_headphones_on()
+        return self.ship_a_dashboard()
+```
+
 <br>
+
+## 🖥️ my desk
 
 <div align="center">
-
-![](https://img.shields.io/badge/🏢_@-4Sale_International-2a1f4a?style=for-the-badge&labelColor=2a1f4a&color=c4b5f0)
-&nbsp;
-![](https://img.shields.io/badge/📜-PL--300_·_DP--600_·_DP--900-0f1f3d?style=for-the-badge&color=90bff5)
-&nbsp;
-![](https://img.shields.io/badge/📰-Springer_·_IEEE_·_Nature-0a2a22?style=for-the-badge&color=7dd8b8)
-
-![](https://img.shields.io/badge/🌍_Google-WTM_Ambassador-2a1a00?style=for-the-badge&color=f0c070)
-&nbsp;
-![](https://img.shields.io/badge/⚡_Microsoft-Beta_Ambassador-1a1040?style=for-the-badge&color=c4b5f0)
-
+<img src="assets/setup.svg" alt="My desk: a code editor, a live dashboard and an analysis notebook, with coffee and headphones" width="100%">
 </div>
 
-<br>
-
----
-
-## 🌙 &nbsp; hey, it's me!
-
-> *"somewhere between a snowflake queries and a tableau dashboards,*
-> *I found my kind of magic."*
-
-I'm **Nourhan** — a Data Analytics Engineer who turns raw, messy data into stories that actually mean something. By day I'm building end-to-end analytics at **4Sale**, Kuwait's biggest classifieds platform — dbt models, Snowflake queries , Tableau dashboards that millions of user journeys flow through. ✨
-
-
-```
-Analytics Engineer @ 4Sale International  
-B.Sc. Artificial Intelligence — Kafrelshikh University (GPA: 3.9/4.0, Excellent with Honors)  
-Publications: Springer LNNS · IEEE Xplore · Scientific Reports (Nature)  
-Contact: nourhanelsabawy@gmail.com
-```
-
-> ⚡ *fun fact — food 🍲 and music 🎶 are my fuel. great data helps too.*
+<sub>Left: models in SQL and dbt. Centre: the dashboard they feed. Right: the analysis and forecast behind it. And yes, the coffee is always hot.</sub>
 
 <br>
 
----
+## 📈 impact, in numbers
 
-## 🛠️ &nbsp; my little corner of the tech universe
+<img src="assets/impact.svg" alt="Impact in numbers" width="100%">
+
+<br>
+
+## 🏗️ how I build
+
+<img src="assets/pipeline.svg" alt="Medallion pipeline from raw data to dashboards" width="100%">
+
+<br>
+
+## 🛠️ tech universe
+
+<img src="assets/stack.svg" alt="Tech stack: Snowflake, dbt, Airflow, Tableau, Power BI, Python, SQL and more" width="100%">
+
+<br>
+
+## 🎤 my daily standup
+
+```yaml
+yesterday:
+  - modeled it, tested it, shipped it
+today:
+  - turning one more messy table into a clear answer
+  - making a dashboard that needs zero explanation
+blockers:
+  - coffee level below 20% ☕
+  - one mysterious NULL, still under investigation 🔍
+soundtrack: whatever keeps the queries flowing 🎶
+```
+
+<br>
+
+## 📰 research & publications
+
+- ✦ [**Explainable Self-Supervised Learning for Medical Image Diagnosis Based on DINO V2 Model and Semantic Search**](https://www.nature.com/articles/s41598-025-15604-6)
+  *Scientific Reports (Nature), 2025*
+- ✦ [**Leverage Dinov2 on Parasitic Egg Detection**](https://link.springer.com/book/9789819654727)
+  *Springer Nature, ISBCom25 (Vol. 1)*
+- ✦ [**Optimizing Medical Image Classification: Leveraging Advanced Segmentation Models for Enhanced Object Detection in Real-World Scenarios**](https://ieeexplore.ieee.org/abstract/document/10950046/)
+  *IEEE, IC-FTAI 2024*
+- ✦ [**Ensemble Machine Learning for Breast Cancer Detection**](https://ieeexplore.ieee.org/abstract/document/10217633/)
+  *IEEE, IMSA 2023*
+
+<br>
+
+## 🏅 certifications
 
 <div align="center">
-
-| ✨ | Specialty | Stack |
-|:---:|:---|:---|
-| 🌀 | **Analytics Engineering** | `dbt` `Snowflake` `Airflow` `SSIS` `Fabric` `Docker` |
-| 📊 | **BI & Visualization** | `Tableau` `Looker` `Power BI` `Grafana` `Superset` |
-| ☁️ | **Databases & Cloud** | `Snowflake` `MySQL` `PostgreSQL` `Azure Synapse` `ADF` |
-| 🐍 | **Programming & ML** | `Python` `SQL` `DAX` `PySpark` `TensorFlow` `Sklearn` |
-| 🐘 | **Big Data** | `Hadoop` `Spark` `Hive` |
-| ⚡ | **Power Platform** | `Power Apps` `Power Automate` `SSAS` `SSRS` |
-
+<img src="assets/certs.svg" alt="Certifications: PL-300, DP-600, DP-900, Pendo, HCIA-AI, HCIP-AI, SQL HackerRank, Airflow 3" width="100%">
 </div>
 
-<br>
-
----
-
-## 🏅 &nbsp; certifications & badges of honour
-
-<div align="center">
-
-![PL-300](https://img.shields.io/badge/✦_PL--300-Power_BI-0078D4?style=flat-square&logo=powerbi&logoColor=white)
-![DP-600](https://img.shields.io/badge/✦_DP--600-Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![DP-900](https://img.shields.io/badge/✦_DP--900-Azure_Data_Fundamentals-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![HCIA](https://img.shields.io/badge/✦_HCIA--AI-Huawei-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
-![HCIP](https://img.shields.io/badge/✦_HCIP--AI-Huawei-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
-![HackerRank](https://img.shields.io/badge/✦_SQL-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)
-![Airflow](https://img.shields.io/badge/✦_Airflow_3-Fundamentals-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-
-</div>
+<sub>[View my Pendo Product Analytics badge on Credly](https://www.credly.com/badges/f700c0f1-39ba-44c2-9f97-4c46d31b3ac1/public_url)</sub>
 
 <br>
 
----
+## 🌍 community
 
-## 📰 &nbsp; things i wrote & got published (wild, right?)
-
-<br>
-
-```
-✦  Leverage DINOv2 on Parasitic Egg Detection
-   └─ Springer LNNS · ISBCom 2025 (Vol. 1)
-   └─ 🔗 link.springer.com/book/9789819654727
-```
-
-```
-✦  Explainable Self-Supervised Learning for Medical Image Diagnosis
-   └─ Scientific Reports (Nature) · 2025
-```
-
-```
-✦  Ensemble Machine Learning for Breast Cancer Detection
-   └─ IEEE Xplore · 2024
-```
-
-```
-✦  Optimizing Medical Image Classification Using Advanced Segmentation Models
-   └─ IEEE Xplore · 2024
-```
+- ⚡ **Microsoft Beta Student Ambassador:** led the data analysis team, ran workshops and spoke at Global Fabric Day at Microsoft Egypt (60+ attendees).
+- 🟢 **Google Women Techmakers Ambassador:** mentorship and community events, including Redefine Possible (200+ attendees) and Experience AI (trainer).
 
 <br>
 
----
+## 🔗 find me
 
-## 🌍 &nbsp; community & giving back
+<p align="center">
+<a href="https://nourhanelsabawy.github.io"><img src="assets/link-website.svg" height="46" alt="Website"></a>
+<a href="https://linkedin.com/in/nourhan-mohamed-elsabawy"><img src="assets/link-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="https://medium.com/@nourhanelsabawy"><img src="assets/link-medium.svg" height="46" alt="Medium"></a>
+<a href="https://kaggle.com/nourhanelsabawy"><img src="assets/link-kaggle.svg" height="46" alt="Kaggle"></a>
+<a href="https://hackerrank.com/profile/nourhanelsabawy"><img src="assets/link-hackerrank.svg" height="46" alt="HackerRank"></a>
+<a href="https://codeforces.com/profile/Noury."><img src="assets/link-codeforces.svg" height="46" alt="Codeforces"></a>
+<a href="https://www.researchgate.net/profile/Nourhan-Elsabawy"><img src="assets/link-researchgate.svg" height="46" alt="ResearchGate"></a>
+<a href="mailto:nourhanelsabawy@gmail.com"><img src="assets/link-email.svg" height="46" alt="Email"></a>
+</p>
 
-| | |
-|:---:|:---|
-| ⚡ | **Microsoft Beta Ambassador** — Led data analysis team, organized workshops & spoke at Global Fabric Day at the Microsoft Egypt Office |
-| 🟢 | **Google Women Techmakers Ambassador** — Championing diversity through mentorship, events & community workshops |
-
-<br>
-
----
-
-## 🌙 &nbsp; find me across :
-
-<div align="center">
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect!-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nourhan-mohamed-elsabawy)
-[![Medium](https://img.shields.io/badge/Medium-I_write_things-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@nourhanelsabawy)
-[![Kaggle](https://img.shields.io/badge/Kaggle-I_compete-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/nourhanelsabawy)
-[![GitHub](https://img.shields.io/badge/GitHub-I_build-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nourhanelsabawy)
-[![HackerRank](https://img.shields.io/badge/HackerRank-I_solve-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/profile/nourhanelsabawy)
-[![Codeforces](https://img.shields.io/badge/Codeforces-I_grind-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Noury.)
-
-<br>
-
-```
-✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ✦
-          the moon is always there — so am i 🌙
-✦ · ˚ ˚ · . ˚ ✦ · . · ˚ ✦ · . ˚ . · ✦ ˚ · . ✦ · ˚ ˚ · . ˚ ✦
-```
-
-</div>
+<img src="assets/footer.svg" alt="The moon is always there, and so am I" width="100%">
